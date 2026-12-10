@@ -2,7 +2,10 @@
   "packages": {
     ".": {
       "release-type": "node",
-      "extra-files": ["src/version.ts"]
+      "extra-files": ["src/version.ts"],
+      "versioning": "prerelease",
+      "prerelease-type": "beta",
+      "prerelease": true
     }
   },
   "bump-minor-pre-major": true,
