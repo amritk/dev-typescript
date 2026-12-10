@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.5.0-beta.1](https://github.com/amritk/dev-typescript/compare/v0.5.0-beta...v0.5.0-beta.1) (2026-12-10)
+
+
+### Chores
+
+* **api:** update SDK repository content ([ef2deee](https://github.com/amritk/dev-typescript/commit/ef2deee3f4d6102cf68c8c56e516f5816e1c8fa2))
+* **api:** update SDK repository content ([9b40dc5](https://github.com/amritk/dev-typescript/commit/9b40dc5ac592663c9b7dfc3bcb21ffd294b59776))
+* **api:** update SDK repository content ([cde4b8a](https://github.com/amritk/dev-typescript/commit/cde4b8a81efffda7d0c81a131b2736b561c775b8))
+* **api:** update SDK repository content ([21c7162](https://github.com/amritk/dev-typescript/commit/21c7162ae68849002895477a0cb08d90e823c0c9))
+* **api:** update SDK repository content ([f5b8f29](https://github.com/amritk/dev-typescript/commit/f5b8f29eaf62deaca30cea60dc37696ad6e82733))
+* **api:** update SDK repository content ([db90fd8](https://github.com/amritk/dev-typescript/commit/db90fd847b9e923fdc14ad6f1eef186576a929da))
+* **api:** update SDK repository content ([e8c2123](https://github.com/amritk/dev-typescript/commit/e8c21233368e8f1622d4598db4bbd29a34c3e47d))
+* **api:** update SDK repository content ([9e42d83](https://github.com/amritk/dev-typescript/commit/9e42d8366feb39c9dbe390795eef90eca4e77687))
+* **api:** update SDK repository content ([b151ca4](https://github.com/amritk/dev-typescript/commit/b151ca496dfccce4c411e0712e15d14aa3ec53e4))
+* **api:** update SDK repository content ([4a56616](https://github.com/amritk/dev-typescript/commit/4a5661678686e5f0ebf337c9475fffa73ccb5e69))
+* **api:** update SDK repository content ([04742b4](https://github.com/amritk/dev-typescript/commit/04742b454e0f21a432dcd4e0e322260729f0303f))
+* **api:** update SDK repository content ([3507432](https://github.com/amritk/dev-typescript/commit/350743243812d526ef957073f66f4ea2b65e2ea5))
+* **api:** update SDK repository content ([8c4c0f6](https://github.com/amritk/dev-typescript/commit/8c4c0f62d2e2a7151966f5f1ea7fe773c5abdae9))
+* **api:** update SDK repository content ([8bc06f6](https://github.com/amritk/dev-typescript/commit/8bc06f647958b9cd3e87ae4c06a0160f20645392))
+
 ## [0.5.0-beta](https://github.com/amritk/dev-typescript/compare/v0.4.0...v0.5.0-beta) (2026-12-10)
 
 
